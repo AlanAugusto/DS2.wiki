@@ -11,6 +11,7 @@
 - 🌱  Vegetarian and Eco-Friendly.
 - 🙇  Fascinated about UX and UI Design.
 - 💻  HTML | CSS | Excel | Word | Python | Figma |
+- 🌶️  Crew Member of the Peppers Academy (Study group at University)
 - 💬  Always learning more about, and studying new languages.
 
 ### 💼 I'm currently working with I.T. at Stone Co. :)
