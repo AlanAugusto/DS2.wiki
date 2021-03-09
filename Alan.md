@@ -7,7 +7,7 @@
 - 👀  A very very curious Self-Taught.
 - ✍️  Web Fundamentals Monitor.
 - 🎓  Studying Information Systems at Mackenzie.
-- 🐶  Love 4 Animals. 
+- 🐶  Love Animals. 
 - 🌱  Vegetarian and Eco-Friendly.
 - 🙇  Fascinated about UX and UI Design.
 - 💻  HTML | CSS | Excel | Word | Python | Figma |
