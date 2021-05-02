@@ -2,5 +2,5 @@
 
 # IMPORTANTE !!!!
 
-## Oii Prof, essa semana tivemos um probleminha com os horários para gravar o video... 2 dos integrantes trabalham de segunda a sabado, então nossos horários não batiam, como amanhã é domindo estaremos todos de folga e iremos postar o video o quanto antes, Obrigado :) 
+## Oii Prof, essa semana tivemos um probleminha com os horários para gravar o video... 2 dos integrantes trabalham de segunda a sabado, então nossos horários não batiam, como amanhã é domingo estaremos todos de folga e iremos postar o video o quanto antes, Obrigado :) 
 
